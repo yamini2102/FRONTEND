@@ -19,12 +19,93 @@
         <input type="text" id="name" name="name" placeholder="Your Name" required>
         <br>
         <br>
-        <label for="age">Enter your Age:</label>
+        <label for="age">Enter your Age*:</label>
         <input type="number" id="age" name="age" placeholder="Your Age" required>
         <br>
         <br>
-        <label for="gender">Gender:</label>
-        <input type="radio" id="gender" 
+        <label for="Gender">Gender:</label> 
+        <input type="radio" name="gender" />Male
+        <input type="radio" name="gender" />Female
+        <input type="radio" name="gender" />others
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="email id" required/>
+        <br>
+        <br>
+        <label for="phone">Phone Number:</label>
+        <input type="number" id="phone" minlength="10" maxlength="10" required />
+        <br>
+        <br>
+        <label for="DOB">DOB:</label>
+        <input type="date" id="DOB" required/>
+        <br>
+        <br>
+        <label for="course">Course:</label>
+        <select id="course">
+            <option value="" disabled selected > select one</option>
+            <option>FullStack</option>
+            <option>Data Analyst</option>
+            <option>Data Science</option>
+            <option>JAVA</option>
+
+        </select>
+        <br>
+        <br>
+        <label for="address">Address:</label>
+        <textarea>
+        </textarea>
+        <br>
+        <br>
+        <input type="submit" value="Register"/>
+        <input type="Reset" value="Reset" />
+
     </form>
+    <br>
+    <br>
+    <table border="5" cellpadding="5" cellspacing="5">
+        <thead>
+            <th>S.No</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Email</th>
+            <th>phone number</th>
+            <th>DOB</th>
+            <th>course</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Yamini</td>
+                <td>22</td>
+                <td>Female</td>
+                <td>yamini@gmail.com</td>
+                <td>9876453234</td>
+                <td>22.07.2003</td>
+                <td>JAVA</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Kaviya</td>
+                <td>22</td>
+                <td>Female</td>
+                <td>kaviya@gmail.com</td>
+                <td>9876453234</td>
+                <td>26.07.2003</td>
+                <td>JAVA</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Yamini</td>
+                <td>22</td>
+                <td>Female</td>
+                <td>yamini@gmail.com</td>
+                <td>9876453234</td>
+                <td>22.07.2003</td>
+                <td>JAVA</td>
+            </tr>
+        </tbody>
+    </table>
 </body>
 </html>
